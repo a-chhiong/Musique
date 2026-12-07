@@ -237,7 +237,7 @@ export class HeaderComponent extends LitElement {
     toggleTheme() {
         const newTheme = this.currentTheme === 'light' ? 'dark' : 'light';
         document.documentElement.setAttribute('data-theme', newTheme);
-        localStorage.setItem('staveEditorTheme', newTheme);
+        localStorage.setItem('musiqueTheme', newTheme);
         this.currentTheme = newTheme;
     }
 
@@ -264,7 +264,7 @@ export class HeaderComponent extends LitElement {
             <div class="header-container">
                 <div class="logo-area">
                     <span class="logo-icon">🎼</span>
-                    <span class="logo-title">StaveEditor</span>
+                    <span class="logo-title">Musique</span>
                     <span class="logo-subtitle">ABC Studio</span>
                 </div>
 

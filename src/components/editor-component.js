@@ -373,7 +373,8 @@ export class EditorComponent extends LitElement {
         super();
         this.abcCode = '';
         this.toolbarOpen = false;
-        this.showLineNumbers = localStorage.getItem('staveEditorShowLineNumbers') !== 'false';
+        const storedLineNumbers = localStorage.getItem('musiqueShowLineNumbers') ?? localStorage.getItem('staveEditorShowLineNumbers');
+        this.showLineNumbers = storedLineNumbers !== 'false';
         this.lineNumbers = [1];
     }
 
@@ -393,7 +394,7 @@ export class EditorComponent extends LitElement {
 
     toggleLineNumbers() {
         this.showLineNumbers = !this.showLineNumbers;
-        localStorage.setItem('staveEditorShowLineNumbers', String(this.showLineNumbers));
+        localStorage.setItem('musiqueShowLineNumbers', String(this.showLineNumbers));
         this.requestUpdate();
         setTimeout(() => this.syncScroll(), 10);
     }

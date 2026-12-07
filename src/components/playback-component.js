@@ -239,7 +239,7 @@ export class PlaybackComponent extends LitElement {
         this.currentTime = '0:00';
         this.totalTime = '0:00';
         
-        const storedTempo = localStorage.getItem('staveEditorTempo');
+        const storedTempo = localStorage.getItem('musiqueTempo') ?? localStorage.getItem('staveEditorTempo');
         this.tempoMultiplier = storedTempo ? parseFloat(storedTempo) : 1.0;
         
         this.audioContext = null;
@@ -506,7 +506,7 @@ export class PlaybackComponent extends LitElement {
     async changeSpeed(mult) {
         if (this.tempoMultiplier === mult) return;
         this.tempoMultiplier = mult;
-        localStorage.setItem('staveEditorTempo', mult.toString());
+        localStorage.setItem('musiqueTempo', mult.toString());
 
         const wasPlaying = this.isPlaying;
         const currentProgress = parseFloat(this.progress) / 100 || 0;

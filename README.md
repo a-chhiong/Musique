@@ -1,4 +1,4 @@
-# 🎼 StaveEditor
+# 🎼 Musique
 
 一個專為寫譜設計的精緻 ABC 記譜法編輯器 (ABC Notation Editor Studio)。本專案採用現代化的 **Vite** 構建工具與 **Lit** 網頁組件架構。
 
@@ -46,7 +46,7 @@ npm run preview
 ## 📁 目錄結構 (Project Structure)
 
 ```text
-StaveEditor/
+Musique/
 ├── dist/                      # 生產打包輸出目錄
 ├── public/                    # 靜態資源 (不經 Vite 編譯，直接複製)
 │   └── unknown_song.md

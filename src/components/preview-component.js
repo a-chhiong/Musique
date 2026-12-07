@@ -940,7 +940,7 @@ export class PreviewComponent extends LitElement {
                     ${!hasCode ? html`
                         <div class="empty-state">
                             <span class="empty-icon">🎵</span>
-                            <p>StaveEditor is ready.<br>Type ABC notation or choose a Preset to begin.</p>
+                            <p>Musique is ready.<br>Type ABC notation or choose a Preset to begin.</p>
                         </div>
                     ` : html`
                         <div class="stave-paper" @dblclick="${this.openLightbox}" title="Double-click to open Fullscreen Lightbox" style="${`width: ${paperWidthPercent}%; min-width: ${paperWidthPercent}%;`}">
